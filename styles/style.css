@@ -1,0 +1,122 @@
+body{
+    width: 1280;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #EFEFEF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+    padding: 15px;
+}
+
+h1{
+color: #A9A9A9;
+font-size: 48px;
+}
+
+header{
+    text-align: center;
+    background-color: #CAEBF2;
+    padding-bottom: 5px;
+}
+
+nav{
+    border-radius: 20px;
+    margin: 15px;
+    background-color: #FF3B3F;
+    height: 70px;
+}
+
+a{
+    text-decoration: none;
+    display: inline-block;
+    width: 200px;
+    font-size: 25px;
+    padding: 7px;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 11px;
+
+}
+
+a:link, a:visited{
+    color: #EFEFEF;
+}
+
+a:hover{
+    background-color: #EFEFEF;
+    border-radius: 50px;
+}
+div{
+    margin-top: 15px;
+    padding: 7px;
+}
+
+h2{
+    font-size: 40px;
+    text-align: center;
+    color: #000;
+    border:5px solid black;
+    
+}
+
+h3{
+    font-size: 40px;
+    color: black;
+    text-align: center;
+    border: 1px solid #000;
+    
+}
+
+p{
+    font-size: 20px;
+    text-align: justify;
+}
+
+img{
+    display: block;
+    width: 750px;
+    margin-right: auto;
+    margin-left: auto;
+    border-radius: 30px;
+    box-shadow: 5px 5px 10px rgba(0,0, 0,0.5);
+}
+.image{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+#copy{
+    text-align: center;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #CAEBF2;
+    padding: 10px;
+}
+
+#map{
+    text-align: center;
+    border: 1px solid green;  
+    text-align: center;
+}
+#dados{
+    border:1px solid green;
+    text-align: center;
+}
+.contact{
+    width: 50%;
+    display: block;
+    font-size: 30px;
+    text-decoration: none;
+    color: rgb(6, 233, 157);
+    text-align: center;
+}
+
+.contact:link, .contact:visited{
+
+    color: rgb(0, 250, 167);
+    text-align: center;
+}
+.contact.hover{
+    font-style: italic;
+}
